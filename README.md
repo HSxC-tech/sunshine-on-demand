@@ -44,3 +44,7 @@ Encerre o Sunshine, aguarde a tela virtual sumir e execute em um PowerShell como
 O desinstalador remove o atalho e a tarefa, restaura o estado anterior do adaptador e devolve a configuração de início do serviço se ela ainda estiver em Manual. As opções de captura alteradas pelo instalador são restauradas quando o valor aplicado continua presente. Sunshine, Moonlight, o driver e os pareamentos ficam instalados.
 
 Projeto independente, desenvolvido com auxílio do Codex. Consulte a [documentação do Sunshine](https://docs.lizardbyte.dev/projects/sunshine/v2026.914.233613/md_docs_2configuration.html) e o [guia do Moonlight](https://github.com/moonlight-stream/moonlight-docs/wiki/Setup-Guide) para configurar seus respectivos aplicativos.
+
+## Sobre o projeto
+
+<img src="assets/retrato.jpg" alt="Retrato de uma pessoa sorrindo, de óculos e camisa azul clara" width="140">
